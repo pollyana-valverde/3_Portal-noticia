@@ -1,16 +1,16 @@
-#featured{
-    img{
+#featured {
+    img {
         height: 100%;
         object-fit: cover;
         border-radius: 4px;
     }
 
-    .card{
+    .card {
         position: relative;
         border-radius: 4px;
         overflow: hidden;
 
-        &::before{
+        &::before {
             content: '';
             position: absolute;
             inset: 0;
@@ -19,12 +19,16 @@
             border-radius: 4px;
         }
 
-        figcaption{
+        figcaption {
             position: absolute;
             bottom: 0;
             padding: 24px;
 
-            h2{
+            &:has(.text-lg) {
+                padding: 12px;
+            }
+
+            h2 {
                 margin-top: 8px;
             }
         }

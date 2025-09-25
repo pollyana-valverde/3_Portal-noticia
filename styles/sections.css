@@ -1,28 +1,28 @@
-
-section header{
+section header {
     border-top: 1px solid var(--stroke-color);
     padding-block: 12px 24px;
     font: var(--text-span);
 
-    a{
+    a {
         justify-self: end;
         align-items: center;
         gap: 8px;
 
-        span{
-            background: url(../assets/icons/arrow-right.svg) no-repeat center;
+        span {
+            background-image: url(../assets/icons/ArrowRight.svg);
             width: 16px;
             height: 16px;
         }
 
-        &:hover{
-            background: url(../assets/icons/arrow-right-hover.svg) no-repeat center;
+        &:hover span {
+            background-image: url(../assets/icons/ArrowRight-hover.svg);
         }
     }
 }
 
 #featured {
     grid-area: featured;
+
     img {
         height: 100%;
         object-fit: cover;
@@ -59,60 +59,61 @@ section header{
     }
 }
 
-#weekly{
+#weekly {
     grid-area: weekly;
-    
-    &>div{
+
+    &>div {
         grid-template-columns: repeat(4, 292px);
     }
-    img{
+
+    img {
         height: 160px;
     }
 
-    figure{
+    figure {
         position: relative;
 
-        .content-tag{
+        .content-tag {
             position: absolute;
             top: 8px;
             left: 8px;
         }
 
-        p{
+        p {
             margin-top: 8px;
             font-weight: 800;
         }
     }
 }
 
-#ai{
+#ai {
     grid-area: ai;
 
-    img{
+    img {
         width: 176px;
         aspect-ratio: 1/1;
         object-fit: cover;
     }
 
-    h3{
+    h3 {
         margin-block: 8px;
     }
 
 
 }
 
-aside{
+aside {
     grid-area: aside;
 }
 
-#more{
+#more {
     margin-top: 32px;
 
-    h3{
+    h3 {
         margin-top: 8px;
     }
-    
-    img{
+
+    img {
         width: 72px;
         aspect-ratio: 1/1;
         object-fit: cover;
